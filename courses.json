@@ -1,0 +1,37 @@
+[
+  {
+    "course": "Python Basics",
+    "prerequisite": "None",
+    "difficulty": "Beginner",
+    "duration": "4 Weeks",
+    "skills_gained": ["Python", "Problem Solving"]
+  },
+  {
+    "course": "Data Structures and Algorithms",
+    "prerequisite": "Python Basics",
+    "difficulty": "Intermediate",
+    "duration": "6 Weeks",
+    "skills_gained": ["DSA", "Logical Thinking"]
+  },
+  {
+    "course": "Machine Learning Fundamentals",
+    "prerequisite": "Data Structures and Algorithms",
+    "difficulty": "Intermediate",
+    "duration": "8 Weeks",
+    "skills_gained": ["ML Models", "Data Analysis"]
+  },
+  {
+    "course": "Deep Learning",
+    "prerequisite": "Machine Learning Fundamentals",
+    "difficulty": "Advanced",
+    "duration": "8 Weeks",
+    "skills_gained": ["Neural Networks", "CNN", "RNN"]
+  },
+  {
+    "course": "Generative AI",
+    "prerequisite": "Deep Learning",
+    "difficulty": "Advanced",
+    "duration": "4 Weeks",
+    "skills_gained": ["LLMs", "Prompt Engineering", "AI Agents"]
+  }
+]
