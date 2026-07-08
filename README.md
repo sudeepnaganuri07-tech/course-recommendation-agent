@@ -81,3 +81,15 @@ python app.py
 - Larger course database
 - Progress tracking
 - Dynamic course fetching
+## Sample Output
+
+### Input Profile
+Name: Rahul
+Background: BCA Student
+Skills: Python
+Goal: Data Scientist
+
+### Output
+- Skill Gap Analysis
+- Recommended Learning Path
+- Career Readiness Summary
